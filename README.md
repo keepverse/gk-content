@@ -37,7 +37,6 @@ registries that describe the game's own world.
 and text commercially. (`gk-assets` carries MIT — that is a separate, recorded
 risk, and the plan does not depend on it.)
 
-## Status
+## Contributing
 
-Empty. `kvsplit` has no ownership rule routing content here yet; `data/seed/**`
-still points at `gk-data`.
+Issues and pull requests are welcome: [contributing guide](https://github.com/keepverse/gestatome-workspace/blob/main/CONTRIBUTING.md).
