@@ -1,14 +1,14 @@
 # gk-content — agent guide
 
 Original Keepverse content: names, flavour, narrative, and the authored
-registries. **Private.**
+registries. **Public repository.**
 
 Workspace rules: `../AGENTS.md`. Docs: `../docs/`.
 
 ## Rules specific to this repo
 
-- **This repo is private, always.** It carries the game's written identity and is
-  outside any "make this public" gate. That is a decision, not an oversight.
+- **This repository is public.** It carries the game's written identity, so commit
+  only text that is ours and ready to be read.
 - **Never hand-edit generated content.** Anything with `_meta.model` /
   `promptVersion` / `batch` provenance is a generator's output — the generator
   lives in `gk-forge`. Fix it there, regenerate, commit the diff.
